@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# Model (file besar, hasil training)
+src/models/*.pkl
+src/models/*.png
+
+# Dataset audio (file besar)
+src/dataset/audio/
+src/dataset/audio_wav/
+src/dataset/audioWav/
+src/dataset/processed/
+src/dataset/rawData/
+
+# Dataset processed (bisa di-generate ulang)
+src/dataset/processed/data_augmented.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
